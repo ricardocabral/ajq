@@ -34,6 +34,9 @@ changes. Use the standard section names `Added`, `Changed`, `Deprecated`,
 
 ### Fixed
 
+- Updated gojq to v0.12.21, fixing comparisons between large integers and
+  floating-point values, slice assignments, and errors from circular jq
+  module imports.
 - Restored compatibility with gojq v0.12.20 by checking every `reduce` and
   `foreach` destructuring alternative during semantic planning and generator
   safety checks.
