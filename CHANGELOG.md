@@ -34,6 +34,8 @@ changes. Use the standard section names `Added`, `Changed`, `Deprecated`,
 
 ### Fixed
 
+- Kept CodeQL action updates together and removed invalid local worktree
+  references that caused checkout cleanup warnings in security analysis.
 - Updated gojq to v0.12.21, fixing comparisons between large integers and
   floating-point values, slice assignments, and errors from circular jq
   module imports.
